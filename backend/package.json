@@ -1,0 +1,30 @@
+{
+  "name": "congreso-simulador-backend",
+  "version": "1.0.0",
+  "description": "Backend para el simulador de sesiones de control del Congreso de España",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["congreso", "simulador", "parlamentario", "educativo"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/cors": "^2.8.13",
+    "@types/node": "^20.4.2",
+    "@types/uuid": "^9.0.2",
+    "tsx": "^3.12.7",
+    "typescript": "^5.1.6"
+  }
+}
